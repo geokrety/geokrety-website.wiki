@@ -32,12 +32,14 @@ SyncParameters:
 - current gk-geokrety table
 - a job startup trigger (a cron entry config)
 - `konfig` entries:
--- `gkm_consistency_max_duration_sec` : a job max duration in seconds
--- `gkm_consistency_max_batch_size`: a batch size is geokrety select limit
--- `gkm_consistency_roll_min_days`: min days limit between rolls
--- `gkm_consistency_roll_number_to_keep`:  number of roll history to keep
--- `gkm_consistency_diretory`: an output log directory
--- `gkm_api_endpoint`: GeoKretyMap API endpoint
+
+*konfig*:
+- `gkm_consistency_max_duration_sec` : a job max duration in seconds
+- `gkm_consistency_max_batch_size`: a batch size is geokrety select limit
+- `gkm_consistency_roll_min_days`: min days limit between rolls
+- `gkm_consistency_roll_number_to_keep`:  number of roll history to keep
+- `gkm_consistency_diretory`: an output log directory
+- `gkm_api_endpoint`: GeoKretyMap API endpoint
 
 ## Design of a job
 
