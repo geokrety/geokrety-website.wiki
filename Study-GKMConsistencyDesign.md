@@ -38,13 +38,13 @@ SyncParameters:
 - `gkm_consistency_max_batch_size`: a batch size is geokrety select limit
 - `gkm_consistency_roll_min_days`: min days limit between rolls
 - `gkm_consistency_roll_number_to_keep`:  number of roll history to keep
-- `gkm_consistency_diretory`: an output log directory
+- `gkm_consistency_directory`: an output log directory
 - `gkm_api_endpoint`: GeoKretyMap API endpoint
 
 ## Design of a job
 
-Started by cron configuration, the goal of a job is to start and try to finish a roll in the limit of max duration.
-But generally more than one job could be necessary to end a roll.
+Started by cron configuration, the goal of a job is to start (or continue) and try to finish a roll in the limit of max duration.
+Generally more than one job could be necessary to end a roll.
 This way we can spread the load over several days for a roll.
 - If a roll couldn't be finished in the limit, a SyncState is produced and stored for the next job.
 - If a job is triggered with an ended roll as SyncState, a new roll is started if and only if the roll min interval day is reached. rollId is incremented.
@@ -52,13 +52,13 @@ This way we can spread the load over several days for a roll.
 ## Design of a roll and batches
 
 A roll is defined by the check of all geokrety table entries.
-This check is done by one or more batches (depend of X):
+This check is done by one or more batches (depend of data and `gkm_consistency_max_batch_size` (as X)):
 - We start by using current datetime and a selecting X geokrety order by creation date desc.
 - X is max batch size, 
 - A batch will compare this X geokrety with remote GKM state using GKM API (cf dedicated section),
 
-When a batch is finished, then `timestamp`is set to geokrety min creationdate (to be used as max timestamp for the next batch iteration).
-- a new batch could start if and only if the job max duration seconds is not reached.
+When a batch is finished, then `timestamp` is set to geokrety min creationdate. `timestamp` is then used as max timestamp for the next batch iteration.
+- a new batch could start if and only if the job max duration seconds is not reached, else the next batch will be done by the next job.
 
 ## End of a roll
 
@@ -68,13 +68,13 @@ We need to store the roll history and null as timestamp
 ## Design of admin page: new sync section
 
 Admin page should inlude:
-- array of last Y roll
-- for each roll: state, number of handled geokrety, number of unsync geokrety with afriendly reminder to the output rollId directory log.
+- array of last Y rolls
+- for each roll: state, number of handled geokrety, number of unsync geokrety with a friendly reminder to the output rollId directory log.
 
 
-## Compage Geokrety with GKM entries
+## Compare Geokrety with GKM entries
 
-The following geokrety information will be used to compare `gk-geokrety` entry with related GKM API call:
+The following geokrety informations will be used to compare `gk-geokrety` entry with related GKM API call:
 - id 
 - dateMoved
 - ownerName
@@ -88,3 +88,5 @@ The following geokrety information will be used to compare `gk-geokrety` entry w
 - imageSrc
 - name 
 - lastMoveId 
+
+( need to progress a little on analysis to complete this section)
