@@ -9,7 +9,7 @@ A sync state object defines the current consistency check status.
 It could be null (very first time), else it is stored in temporary cache file on disk.
 
 `SyncState` attributes:
-- `rollId` : current roll identifier, from 10_000 to 19_999. A rollId is incremented by 1 when a roll is finishehd. If an incremented rollId is out of range, then min value must be used.
+- `rollId` : current roll identifier, from 10_000 to 19_999. A rollId is incremented by 1 when a roll is finished. If an incremented rollId is out of range, then min value must be used.
 - `timestamp` : define the current geokrety offset to use (geokrety max creation date). When a batch select gives 0 result with timestamp as max creation date, then the roll is finished, timestamp is set to null, and we need to restart from scratch (last created geokrety from now as first batch).
 - `geokrety_count` : number of analyzed geokrety
 - `unsync_geokrey_count` : number of unsync geokrety
