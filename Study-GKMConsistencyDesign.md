@@ -2,7 +2,7 @@ This page aim to define GeoKretyMap consistency check job: [issue#328](https://g
 
 ## Definitions
 
-### SynState
+### SyncState
 
 A sync state object defines the current consistency check status.
  
