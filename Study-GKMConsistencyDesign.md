@@ -1,4 +1,4 @@
-This page aim to define GeoKretyMap consistency check job.
+This page aim to define GeoKretyMap consistency check job: geokrety/geokrety-website#328
 
 ## Definitions
 
