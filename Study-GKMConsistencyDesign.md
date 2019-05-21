@@ -36,7 +36,7 @@ SyncParameters:
 - job `config` entries:
 
 *config*:
-- `gkm_consistency_max_duration_sec` : a job max duration in seconds
+- `gkm_consistency_max_duration_sec` : a job max duration in seconds   // TBD maybe instead of splitting job by duration, need to split by workload to allow multiple instances at a time
 - `gkm_consistency_max_batch_size`: a batch size is geokrety select limit
 - `gkm_consistency_roll_min_days`: min days limit between rolls
 - `gkm_api_endpoint`: GeoKretyMap API endpoint
@@ -97,7 +97,7 @@ The following geokrety informations will be used to compare `gk-geokrety` entry 
 
 
 ## Job outputs (result)
-As this service could be run on multiple instance, service must push logs to minio. (more details to come)
+As this service could be run on multiple instances, service must push logs to minio. (more details to come)
 
 Each produced logs must embed a tag corresponding to the current business logic, so when applicable
 - rollId
