@@ -41,11 +41,11 @@ Job definition:
 - at the **end of the roll**, a new log entry is added with batch result : sum of geokrety analyzed, sum of unsync geokrety
 
 Job throttling
-- rollId and rollEndDate are stored on redis
-- no rollId and no rollEndDate means that we never had a consistency job in the past
-- rollId value starts from 1 the first time and is incremented by one (redis atomic counter)
-- rollEndDate value is -1 when an analysis is in progress
-- rollEndDate value is positive timestamp of the last ended analysis
+- `rollId` and `rollEndDate` are stored on redis
+- no `rollId` and no `rollEndDate` means that we never had a consistency job in the past
+- `rollId` value starts from `1` the first time and is incremented by one (redis atomic counter)
+- `rollEndDate` value is `-1` when an analysis is in progress
+- `rollEndDate` value is positive timestamp of the last ended analysis
 - we could state a new job if and only if (rollId is null) or (rollId is set, and rollEndDate is positive and rollEndDate+gkm_consistency_roll_min_days days < now())
 
 ## Admin point of view
@@ -82,6 +82,15 @@ Each produced logs must embed a tag corresponding to the current business logic,
 - geokretyId
 - unsync field(s)
 
+## Job metrics
+
+We could define a redis entry per compare result
+- `gkm_sync_ok_(id)`: value is a timestamp of the last succesfull compare
+- `gkm_sync_ko_(id)`: value is a map : first_time => first unsuccesfull compare timestamp, last_time => last unsuccesfull compare timestamp, coun t=> number of unsuccesfull compares, reason=> last unsuccesfull compare result
+
+metrics gauges endpoint provide:
+- `gkm_sync_ok_*`: number of sync geokrety
+- `gkm_sync_ko_*`: number of unsync geokrety
 
 ## Improvements
 ### Centralized datas and logs
