@@ -3,16 +3,16 @@
 
 ## GK Legacy
 
-* Feature freeze
+* ✔️ Feature freeze
 
-* First pass rewrite @kumy - contributions are welcome (branch: feature/new-theme)
+* ▶️ First pass rewrite @kumy - contributions are welcome (branch: feature/new-theme)
   * Split content from logic
   * Upgrade to smarty 3
   * New theme
   * Migration to Repository Classes
   * Mobile friendly
 
-* Fusion of GKM -> GK
+* ▶️ Fusion of GKM -> GK
   * Monitor synchronization status @boly38 #328
   * Ping GKM (or more generally partners #324) for updates
   * Maps on GK website
@@ -33,10 +33,10 @@
 ```
 
 * Improve QATesting
- - Test new theme
- - Add more tests
+  * Test new theme
+  * Add more tests
 
-* Deploy new-theme allong with legacy
+* Deploy new-theme along with legacy
 * Request alpha, beta testers to open issues
 * Deploy new-theme as main website
 * Feature un-freeze
