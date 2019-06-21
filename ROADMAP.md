@@ -1,24 +1,61 @@
-# Development plans and improvement areas for Geokrety.org
 
+# ROADMAP
 
-## Community
+## GK Legacy
 
-- Advertise GK more? Analyze search engines, SMM, email involvement and so on. Also IRL activities maybe?
-- Improve integrations and partnership with GC services (educate people about GKs, add more integration features to less supported services?)
+* Feature freeze
 
-## UI
+* First pass rewrite @kumy - contributions are welcome (branch: feature/new-theme)
+  * Split content from logic
+  * Upgrade to smarty 3
+  * New theme
+  * Migration to Repository Classes
+  * Mobile friendly
 
-- New redisign for proper mobile-friendly version and fresher look
+* Fusion of GKM -> GK
+  * Monitor synchronization status @boly38 #328
+  * Ping GKM (or more generally partners #324) for updates
+  * Maps on GK website
+  * c:geo migrate to new enpoints https://github.com/cgeo/cgeo/pull/7641 (available starting next release)
 
-## Features
+* Improve first contribution steps
+  * describe deployment steps
+  * instructions to build dev setup
+  * write contribution guidelines
+```
+    no force push to master
+    no push at all on prod
+    start work on branch
+    open issue first and reference in commits
+    open PR to merge on master
+    PR need to be rebased
+    PR need to pass tests
+```
 
-Is there any kind of voting for features from community side? It could be a good indicator if a lot of users are asking about something. Is there some kinda messages for donating, maybe paying users are asking for something?
+* Improve QATesting
+ - Test new theme
+ - Add more tests
 
-And/or prioritized list of Github issues? However there should be still some kind of major direction...
+* Deploy new-theme allong with legacy
+* Request alpha, beta testers to open issues
+* Deploy new-theme as main website
+* Feature un-freeze
 
-## Development
-Internal tasks which do not have direct impact on the service, however are important for ease of maintenance, support and involving new contributors.
+* Advertising
+  * Social media @boly38
+  * News
+  * Polls => https://polls.geokrety.org
+  * Via partners
+  * Videos, tutorials
 
-- Tests, refactoring, bloody legacy?
-- Documentation (API?)
-- ~~Deploy process~~
+* Recruit new contributors
+
+* Refactor cron scripts
+
+GK NG:
+======
+
+* API v2 => https://github.com/geokrety/geokrety-api
+* API v2 OAuth
+* Frontend => https://github.com/geokrety/geokrety-frontend
+* Enroll our partners to new api
