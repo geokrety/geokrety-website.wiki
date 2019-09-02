@@ -1,4 +1,5 @@
 # how to backup / restore geokrety db
+- docs [gist](https://gist.github.com/spalladino/6d981f7b33f6e0afe6bb)
 
 ## for windows gkShell users
 
