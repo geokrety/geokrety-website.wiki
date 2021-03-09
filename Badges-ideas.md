@@ -11,7 +11,7 @@ Only dropped moves are counted
 
 ## Most different GK logged
 
-A dip/drop count only one per GK per user
+A dip/drop count only once per GK per user
 
 
 ## Most visited countries
