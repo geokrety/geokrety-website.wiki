@@ -26,7 +26,7 @@ a dip or a drop counts only once per country per users
 a dip or a drop counts only once per country per GK
 
 ## Most dwelling countries per user
-a drop or a grab counts only once per country for all user GKs. User is different when to grab and when to drop.
+a drop or a grab counts only once per country per user. User is different when to grab and when to drop.
 
 ## Most dwelling countries per GKs
 
@@ -48,3 +48,9 @@ a dip or a drop counts only once per country per user
 
 a dip or a drop counts only once per country per GK
 
+## Most dwelling continents per user
+a drop or a grab counts only once per continent per user. User is different when to grab and when to drop.
+
+## Most dwelling continents per GKs
+
+a drop or a grab counts only once per continent per GK. User is different when to grab and when to drop.
