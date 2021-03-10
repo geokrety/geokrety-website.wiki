@@ -54,3 +54,7 @@ a drop or a grab counts only once per continent per user. User is different when
 ## Most dwelling continents per GKs
 
 a drop or a grab counts only once per continent per GK. User is different when to grab and when to drop.
+
+## Donator
+
+## Donator per year
