@@ -58,3 +58,6 @@ a drop or a grab counts only once per continent per GK. User is different when t
 ## Donator
 
 ## Donator per year
+
+## Most picture uploaded per GK
+new pictures are counted per GK
