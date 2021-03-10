@@ -8,6 +8,9 @@ What about changing the rules or create new badges. Let's add here new badges id
 
 Only dropped moves are counted
 
+## Grabbed only badge
+
+Only Grabbed moves are counted
 
 ## Most different GK logged
 
@@ -22,3 +25,9 @@ a dip or a drop counts only once per country for all user GKs
 
 a dip or a drop counts only once per country per GK
 
+## Most dwelling countries per user
+a drop or a grab counts only once per country for all user GKs. User is different when to grab and when to drop.
+
+## Most dwelling countries per GKs
+
+a drop or a grab counts only once per country per GK. User is different when to grab and when to drop.
