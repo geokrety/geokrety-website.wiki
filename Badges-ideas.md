@@ -19,7 +19,7 @@ A dip/drop counts only once per GK per user
 
 ## Most visited countries per user
 
-a dip or a drop counts only once per country for all user GKs
+a dip or a drop counts only once per country per users
 
 ## Most visited countries per GKs
 
@@ -31,3 +31,20 @@ a drop or a grab counts only once per country for all user GKs. User is differen
 ## Most dwelling countries per GKs
 
 a drop or a grab counts only once per country per GK. User is different when to grab and when to drop.
+
+## Altitude range per user
+
+a dip or a drop counts only once per range altitude range per user : e.g 0-500m, 501-1000m, 1001-1501m...
+
+## Altitude range per GKs
+
+a dip or a drop counts only once per range altitude range per GK : e.g 0-500m, 501-1000m, 1001-1501m ....
+
+## Most visited continents per user
+
+a dip or a drop counts only once per country per user
+
+## Most visited continents per GK
+
+a dip or a drop counts only once per country per GK
+
