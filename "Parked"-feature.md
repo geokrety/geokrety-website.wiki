@@ -34,3 +34,6 @@ Note: We should take care of the SQL request using to compute the `hand_of` fiel
 * On the GK page, the same link could be used as a toggle (Parked/Released).
 * Owner can delete the `parked` log entry to `release` the GK.
 * On the move page, the log type list should be dynamically updated to reflect the rules.
+
+# Related ideas
+* allow a "coordinate less" log of the type "discovered somewhere in the hands of the owner".
