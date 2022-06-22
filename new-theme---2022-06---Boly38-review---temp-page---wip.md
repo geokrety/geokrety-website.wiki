@@ -101,3 +101,10 @@ Nous ne fournissons aucune garantie quant à l’exactitude, rapidité, performa
 
 Vous reconnaissez que ces informations et matériaux peuvent contenir des inexactitudes ou des erreurs et nous excluons expressément toute responsabilité pour ces inexactitudes ou erreurs dans toute la mesure permise par la Loi.
 ```
+
+`J'accepte les termes d'utilisation` => `J'accepte les conditions générales d'utilisation` (add `generales` to the secton title too ?)
+
+### confirmation link 
+- not received (but thats maybe because of staging?)
+- not translated in french ?
+![image](https://user-images.githubusercontent.com/3100576/175024820-2a104213-4e7f-4bf4-98ec-e83c32f206d7.png)
