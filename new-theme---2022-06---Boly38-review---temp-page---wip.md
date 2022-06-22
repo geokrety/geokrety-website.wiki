@@ -31,4 +31,16 @@ that's give me in trouble to follow the steps: maybe set a step number / total i
 ### (minor user experience) invalid tracking code
 After setting an invalid tracking code, the "next" button is enable and move me to the next step: is that wanted?
 
- expect to get an error or a disable button
+ expect to get an error or a disable button.
+
+btw if I try to submit, I m forwarded back to the first red/errored section 👍 
+
+### (minor user experience) Type de signalement
+After clicking on one move type I expect to go directly to the next step (no next button required here?)
+
+### (minor user experience) Donnees supplementaire - captcha not checked
+After all green input, I just missed to check "I'm not a robot" and this is what I get as result:
+![image](https://user-images.githubusercontent.com/3100576/175018891-047ee3b9-f1ac-484e-b90a-a79a88365e8b.png)
+
+I expect to have last step opened (not first one)
+
