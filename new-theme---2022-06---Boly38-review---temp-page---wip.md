@@ -1,13 +1,13 @@
 Following new theme migration #618, here is @boly38 notes
 ## GK home page
-### tracking code
+### (minor style) tracking code
 `Veuillez entrer son Tracking Code ici :` > `Saisir le Tracking Code ici :` in order to avoid cariage return ?
 ![image](https://user-images.githubusercontent.com/3100576/175016683-c3386afa-229d-4066-962d-6e7ed439f48e.png)
 
 
 ## GK (new) move page
 
-### (minor style) - Tracking code helper
+### (minor data) - Tracking code helper
 
 ![image](https://user-images.githubusercontent.com/3100576/175015910-2f6bd576-3b91-47fe-8949-3363d80d2b1f.png)
 - helper popin example is a real geokrety tracking code : is that wanted?
