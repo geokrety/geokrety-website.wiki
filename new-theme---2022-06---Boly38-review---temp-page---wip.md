@@ -27,3 +27,8 @@ that's give me in trouble to follow the steps: maybe set a step number / total i
 - 1/4 - Objet voyageur (GeoKret)
 - 2/4 Type de signalement
 ...
+
+### invalid tracking code
+After setting an invalid tracking code, the "next" button is enable and move me to the next step: is that wanted?
+
+ expect to get an error or a disable button
