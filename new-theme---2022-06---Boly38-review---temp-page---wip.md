@@ -5,7 +5,7 @@ Following new theme migration #618, here is @boly38 notes
 ![image](https://user-images.githubusercontent.com/3100576/175016683-c3386afa-229d-4066-962d-6e7ed439f48e.png)
 
 
-## GK move page
+## GK (new) move page
 
 ### (minor style) - Tracking code helper
 
@@ -44,3 +44,14 @@ After all green input, I just missed to check "I'm not a robot" and this is what
 
 I expect to have last step opened (not first one)
 
+
+## GK geokrety details page
+
+### comment big image limit?
+Does exist a way to set a image width ?
+
+I just paste an image url in my move form (/ comment / add image)
+And this produce the image with real size by default
+(I know that it is not necessarily easy to find a solution to this problem.)
+
+![image](https://user-images.githubusercontent.com/3100576/175019412-10e124e8-5292-4860-b3e7-2e1c437cdf3e.png)
