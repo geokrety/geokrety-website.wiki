@@ -7,12 +7,12 @@ Following new theme migration #618, here is @boly38 notes
 
 ## GK move page
 
-### Tracking code helper
+### (minor style) - Tracking code helper
 
 ![image](https://user-images.githubusercontent.com/3100576/175015910-2f6bd576-3b91-47fe-8949-3363d80d2b1f.png)
 - helper popin example is a real geokrety tracking code : is that wanted?
 
-### Move a geokrety - where is submit buttons?
+### (minor user experience) Move a geokrety - where is submit buttons?
 
 Submit button is by default hidden in last section "Données supplémentaires": not visible for a non initied used
 ![image](https://user-images.githubusercontent.com/3100576/175016435-badb417a-94c8-4d8d-90a2-447907982127.png)
@@ -28,7 +28,7 @@ that's give me in trouble to follow the steps: maybe set a step number / total i
 - 2/4 Type de signalement
 ...
 
-### invalid tracking code
+### (minor user experience) invalid tracking code
 After setting an invalid tracking code, the "next" button is enable and move me to the next step: is that wanted?
 
  expect to get an error or a disable button
