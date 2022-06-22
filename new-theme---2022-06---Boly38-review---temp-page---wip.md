@@ -48,7 +48,7 @@ I expect to have last step opened (not first one)
 
 ## GK geokrety details page
 
-### comment big image limit?
+### comment image - big image limit?
 - Does exist a way to set a image width ?
 - should the editor set a default width by default ?
 
@@ -58,3 +58,15 @@ And this produce the image with real size by default
 (I know that it is not necessarily easy to find a solution to this problem.)
 
 ![image](https://user-images.githubusercontent.com/3100576/175019412-10e124e8-5292-4860-b3e7-2e1c437cdf3e.png)
+
+### altitude image - not finished?
+If I go to [a given GK details](https://new-theme.staging.geokrety.org/fr/geokrety/GK15171), I can see "altitude image" (if I remember correctly)
+
+![image](https://user-images.githubusercontent.com/3100576/175020715-5c2a9009-aa83-44c2-ac7b-c3589f728cf0.png)
+
+![image](https://user-images.githubusercontent.com/3100576/175020757-7c4a1e88-7db9-4a55-860e-75f4d1ed0893.png)
+
+
+but that's give me some strange image I couldn't understand:
+- either disable the image if there is not enough data to understand it
+- or remove this (not mandatory) feature (until finished)
