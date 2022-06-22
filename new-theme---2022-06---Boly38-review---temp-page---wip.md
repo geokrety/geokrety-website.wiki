@@ -70,3 +70,34 @@ If I go to [a given GK details](https://new-theme.staging.geokrety.org/fr/geokre
 but that's give me some strange image I couldn't understand:
 - either disable the image if there is not enough data to understand it
 - or remove this (not mandatory) feature (until finished)
+
+## Post-login
+### CGU
+Some minor updates/fix:
+```
+Ce document définit les conditions d’utilisation de « geokrety.org ».
+
+Geokrety.org est un service (ci-après dénommé le « Service »)  de geocaching exploité par des volontaires.
+
+Chaque personne qui crée un compte (ci-après dénommé L’ « Utilisateur ») s’engage à respecter les règles de ces termes et conditions dès la procédure d’enregistrement.
+
+Le service est contrôlé et supervisé par un groupe de bénévoles, ci-après dénommé « l’équipe GK ». 
+
+L'équipe GK n’est pas responsable du contenu posté par les utilisateurs sur le Service, ni des dommages résultant(s?) de l’utilisation des informations du Service.
+
+Vous devez vous assurer que les informations publiées par l’Utilisateur sur le Service ne doivent pas porter atteinte à la législation en vigueur. 
+
+En particulier, les contenus publiés par l’Utilisateur ne doivent pas violer le droit d’auteur de tiers. 
+
+Tous contenus (y compris les descriptions des GeoKrety, illustrations et les entrées dans les journaux) publiés sur le Service le sont sous licence Creative Commons BY-NC-SA version 2.5.
+
+La définition complète de cette licence est disponible en ligne sur https://creativecommons.org/licenses/by-nc-sa/2.5/. 
+
+Le contenu du domaine public est admis. 
+
+L’Utilisateur est directement responsable a(u??)près des ayants droit de toutes les violations dans ce domaine sur les contenus qu'il aura publié.
+
+Nous ne fournissons aucune garantie quant à l’exactitude, rapidité, performance, exhaustivité ou pertinence des informations et des matériaux trouvés ou offerts sur ce site pour tout usage particulier.
+
+Vous reconnaissez que ces informations et matériaux peuvent contenir des inexactitudes ou des erreurs et nous excluons expressément toute responsabilité pour ces inexactitudes ou erreurs dans toute la mesure permise par la Loi.
+```
