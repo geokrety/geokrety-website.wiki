@@ -1,4 +1,4 @@
-Following new theme migration #618, here is @boly38 notes
+Following [new theme migration #618](https://github.com/geokrety/geokrety-website/issues/618), here is @boly38 notes
 ## GK home page
 ### (minor style) tracking code
 `Veuillez entrer son Tracking Code ici :` > `Saisir le Tracking Code ici :` in order to avoid cariage return ?
