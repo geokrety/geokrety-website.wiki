@@ -7,6 +7,8 @@ Following [new theme migration #618](https://github.com/geokrety/geokrety-websit
 
 _Kumy Comment_ >> This is related to translation, I suggest you to directly fix it at https://crowdin.geokrety.org
 
+_Boly38 Comment_ >> ok 👍  - crowdin updated
+
 ## GK (new) move page
 
 ### ✔️ (minor data) - Tracking code helper
