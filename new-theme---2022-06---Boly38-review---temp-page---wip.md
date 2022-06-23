@@ -18,7 +18,7 @@ _Kumy Comment_ >> Ignored: Yes this is expected :) 1. I plan to automatically at
 
 _Boly38 Comment_ >> ok 👍  - nothing to do - existing issue may be "car" type and side updates [#465](https://github.com/geokrety/geokrety-website/issues/465)
 
-### (minor user experience) Move a geokrety - where is submit buttons?
+### ✅ (minor user experience) Move a geokrety - where is submit buttons?
 
 Submit button is by default hidden in last section "Données supplémentaires": not visible for a non initied used
 ![image](https://user-images.githubusercontent.com/3100576/175016435-badb417a-94c8-4d8d-90a2-447907982127.png)
@@ -40,6 +40,7 @@ that's give me in trouble to follow the steps: maybe set a step number / total i
 
 _Kumy Comment_ >> createAnIssuePlease: :+1: 
 
+_Boly38 Comment_ >> ok 👍  - issue created [#731](https://github.com/geokrety/geokrety-website/issues/731)
 
 ### (minor user experience) invalid tracking code
 After setting an invalid tracking code, the "next" button is enable and move me to the next step: is that wanted?
