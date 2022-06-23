@@ -55,12 +55,13 @@ _Boly38 Comment_ >> ok 👍  - issue created [#732](https://github.com/geokrety/
 
 btw if I try to submit, I m forwarded back to the first red/errored section 👍 
 
-### (minor user experience) Type de signalement
+### ✅ (minor user experience) Type de signalement
 After clicking on one move type I expect to go directly to the next step (no next button required here?)
 
 
 _Kumy Comment_ >> createAnIssuePlease: yes I agree
 
+_Boly38 Comment_ >> ok 👍  - issue created [#733](https://github.com/geokrety/geokrety-website/issues/733)
 
 ### (minor user experience) Donnees supplementaire - captcha not checked
 After all green input, I just missed to check "I'm not a robot" and this is what I get as result:
