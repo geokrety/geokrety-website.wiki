@@ -44,12 +44,14 @@ _Kumy Comment_ >> createAnIssuePlease: :+1:
 
 _Boly38 Comment_ >> ok 👍  - issue created [#731](https://github.com/geokrety/geokrety-website/issues/731)
 
-### (minor user experience) invalid tracking code
+### ✅ (minor user experience) invalid tracking code
 After setting an invalid tracking code, the "next" button is enable and move me to the next step: is that wanted?
 
  expect to get an error or a disable button.
 
 _Kumy Comment_ >> cannotreproduce/createAnIssuePlease: Really you don't see any error at all? The automatic validation is done when hitting the 6th character or when leaving the field or click the looking glass icon. I've just tested and I don't see the problem you are describing. Could you elaborate?
+
+_Boly38 Comment_ >> ok 👍  - issue created [#732](https://github.com/geokrety/geokrety-website/issues/732)
 
 btw if I try to submit, I m forwarded back to the first red/errored section 👍 
 
