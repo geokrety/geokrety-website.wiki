@@ -9,14 +9,14 @@ _Kumy Comment_ >> This is related to translation, I suggest you to directly fix 
 
 ## GK (new) move page
 
-### (minor data) - Tracking code helper
+### ✔️ (minor data) - Tracking code helper
 
 ![image](https://user-images.githubusercontent.com/3100576/175015910-2f6bd576-3b91-47fe-8949-3363d80d2b1f.png)
 - helper popin example is a real geokrety tracking code : is that wanted?
 
 _Kumy Comment_ >> Ignored: Yes this is expected :) 1. I plan to automatically attribute an award for those who log it. 2. I thought there was an existing issue for that: Add an option to only allow "discover" and "comments" (I think that was a suggestion from @Lineflyer
 
-ok 👍  - issue may be "car" type and side updates [#465](https://github.com/geokrety/geokrety-website/issues/465)
+_Boly38 Comment_ >> ok 👍  - nothing to do - existing issue may be "car" type and side updates [#465](https://github.com/geokrety/geokrety-website/issues/465)
 
 ### (minor user experience) Move a geokrety - where is submit buttons?
 
