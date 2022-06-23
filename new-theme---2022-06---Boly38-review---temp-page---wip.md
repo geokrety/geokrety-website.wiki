@@ -1,7 +1,7 @@
 Following [new theme migration #618](https://github.com/geokrety/geokrety-website/issues/618), here is @boly38 notes
 ## GK home page
 
-### (minor style) tracking code
+### ✅ (minor translation) tracking code
 `Veuillez entrer son Tracking Code ici :` > `Saisir le Tracking Code ici :` in order to avoid cariage return ?
 ![image](https://user-images.githubusercontent.com/3100576/175016683-c3386afa-229d-4066-962d-6e7ed439f48e.png)
 
