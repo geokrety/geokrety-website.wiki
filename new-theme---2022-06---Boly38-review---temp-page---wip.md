@@ -16,6 +16,8 @@ _Kumy Comment_ >> This is related to translation, I suggest you to directly fix 
 
 _Kumy Comment_ >> Ignored: Yes this is expected :) 1. I plan to automatically attribute an award for those who log it. 2. I thought there was an existing issue for that: Add an option to only allow "discover" and "comments" (I think that was a suggestion from @Lineflyer
 
+ok 👍  - issue may be "car" type and side updates [#465](https://github.com/geokrety/geokrety-website/issues/465)
+
 ### (minor user experience) Move a geokrety - where is submit buttons?
 
 Submit button is by default hidden in last section "Données supplémentaires": not visible for a non initied used
