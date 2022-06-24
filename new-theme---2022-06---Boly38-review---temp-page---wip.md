@@ -4,7 +4,7 @@ Following [new theme migration #618](https://github.com/geokrety/geokrety-websit
 
 directly:
 - negative cases - 4xx error page [#734](https://github.com/geokrety/geokrety-website/issues/734)
-
+- log a geokret (move) - form - log date [#740](https://github.com/geokrety/geokrety-website/issues/740)
 
 ## GK home page
 
