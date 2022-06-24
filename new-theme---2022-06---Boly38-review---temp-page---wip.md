@@ -1,4 +1,8 @@
 Following [new theme migration #618](https://github.com/geokrety/geokrety-website/issues/618), here is @boly38 review of [new-theme staging](https://new-theme.staging.geokrety.org/)
+
+## Issues created directly
+- negative cases - 4xx error page [#734](https://github.com/geokrety/geokrety-website/issues/734)
+
 ## GK home page
 
 ### ✅ (minor translation) tracking code
