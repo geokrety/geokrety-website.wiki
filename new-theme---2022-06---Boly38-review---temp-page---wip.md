@@ -70,7 +70,7 @@ _Kumy Comment_ >> createAnIssuePlease: yes I agree
 
 _Boly38 Comment_ >> ok 👍  - issue created [#733](https://github.com/geokrety/geokrety-website/issues/733)
 
-### (minor user experience) Donnees supplementaire - captcha not checked
+### ✅ (minor user experience) Donnees supplementaire - captcha not checked
 After all green input, I just missed to check "I'm not a robot" and this is what I get as result:
 ![image](https://user-images.githubusercontent.com/3100576/175018891-047ee3b9-f1ac-484e-b90a-a79a88365e8b.png)
 
@@ -100,7 +100,7 @@ _Kumy Comment_ >> createAnIssuePlease:
 _Boly38 Comment_ >> ok 👍  - issue created [#735](https://github.com/geokrety/geokrety-website/issues/735)
 
 
-### altitude image - not finished?
+### ✅ altitude image - not finished?
 If I go to [a given GK details](https://new-theme.staging.geokrety.org/fr/geokrety/GK15171), I can see "altitude image" (if I remember correctly)
 
 ![image](https://user-images.githubusercontent.com/3100576/175020715-5c2a9009-aa83-44c2-ac7b-c3589f728cf0.png)
@@ -113,6 +113,8 @@ but that's give me some strange image I couldn't understand:
 - or remove this (not mandatory) feature (until finished)
 
 _Kumy Comment_ >> createAnIssuePlease: Agree we should disable it, it's not yet finished, there is some work started on it but it will take me a long time to implement, so let's go for disable it right now #624
+
+_Boly38 Comment_ >> ok 👍  - issue created [#737](https://github.com/geokrety/geokrety-website/issues/737)
 
 ## Post-login
 ### CGU
