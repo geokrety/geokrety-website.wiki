@@ -1,7 +1,10 @@
 Following [new theme migration #618](https://github.com/geokrety/geokrety-website/issues/618), here is @boly38 review of [new-theme staging](https://new-theme.staging.geokrety.org/)
 
-## Issues created directly
+## Issues created
+
+directly:
 - negative cases - 4xx error page [#734](https://github.com/geokrety/geokrety-website/issues/734)
+
 
 ## GK home page
 
@@ -92,6 +95,8 @@ And this produce the image with real size by default
 
 
 _Kumy Comment_ >> createAnIssuePlease:
+
+_Boly38 Comment_ >> ok 👍  - issue created [#735](https://github.com/geokrety/geokrety-website/issues/735)
 
 
 ### altitude image - not finished?
