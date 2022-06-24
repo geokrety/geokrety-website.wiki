@@ -153,7 +153,7 @@ Vous reconnaissez que ces informations et matériaux peuvent contenir des inexac
 _Kumy Comment_ >> This is related to translation, I suggest you to directly fix it at https://crowdin.geokrety.org
 
 
-### confirmation link 
+### ✅ confirmation link 
 - not received (but thats maybe because of staging?)
 
 _Kumy Comment_ >> createAnIssuePlease: I have to check the specific mail, some are disabled on staging effectively I didn't expect this one to be disabled
