@@ -1,4 +1,4 @@
-Following [new theme migration #618](https://github.com/geokrety/geokrety-website/issues/618), here is @boly38 notes
+Following [new theme migration #618](https://github.com/geokrety/geokrety-website/issues/618), here is @boly38 review of ([new-theme staging](https://new-theme.staging.geokrety.org/)
 ## GK home page
 
 ### ✅ (minor translation) tracking code
