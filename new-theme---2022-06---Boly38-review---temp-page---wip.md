@@ -79,10 +79,11 @@ I expect to have last step opened (not first one)
 
 _Kumy Comment_ >> createAnIssuePlease: yes I agree, but that may be a dirty fix in the background :(
 
+_Boly38 Comment_ >> ok 👍  - issue created [#736](https://github.com/geokrety/geokrety-website/issues/736)
 
 ## GK geokrety details page
 
-### comment image - big image limit?
+### ✅ comment image - big image limit?
 - Does exist a way to set a image width ?
 - should the editor set a default width by default ?
 
