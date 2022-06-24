@@ -117,7 +117,7 @@ _Kumy Comment_ >> createAnIssuePlease: Agree we should disable it, it's not yet 
 _Boly38 Comment_ >> ok 👍  - issue created [#737](https://github.com/geokrety/geokrety-website/issues/737)
 
 ## Post-login
-### CGU
+### ✅ CGU
 Some minor updates/fix:
 ```
 Ce document définit les conditions d’utilisation de « geokrety.org ».
