@@ -158,9 +158,11 @@ _Kumy Comment_ >> This is related to translation, I suggest you to directly fix 
 
 _Kumy Comment_ >> createAnIssuePlease: I have to check the specific mail, some are disabled on staging effectively I didn't expect this one to be disabled
 
+_Boly38 Comment_ >> ok 👍  - issue created [#738](https://github.com/geokrety/geokrety-website/issues/738)
+
 - not translated in french ?
 ![image](https://user-images.githubusercontent.com/3100576/175024820-2a104213-4e7f-4bf4-98ec-e83c32f206d7.png)
 
-
-
 _Kumy Comment_ >> createAnIssuePlease: String is marked to be translatable in the code. And is translated on crowdin. weird...
+
+_Boly38 Comment_ >> ok 👍  - issue created [#739](https://github.com/geokrety/geokrety-website/issues/739)
